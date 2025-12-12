@@ -1,0 +1,11 @@
+
+.icon-fire svg,
+.icon-wifi svg {
+	display: inline;
+	vertical-align: middle;
+}
+.gap__5{
+	gap: 0.5rem
+
+}
+
