@@ -1,3 +1,24 @@
+@font-face {
+	font-family: "JosefinSlab";
+	src: url("./fonts/Josefin_Slab/static/JosefinSlab-Regular.ttf");
+}
+@font-face {
+	font-family: "JosefinSlabBold";
+	src: url("./fonts/Josefin_Slab/static/JosefinSlab-Bold.ttf");
+}
+@font-face {
+	font-family: "Peugeot";
+	src: url("./fonts/peugeot/PeugeotRegular.otf");
+}
+@font-face {
+	font-family: "PeugeotLight";
+	src: url("./fonts/peugeot/PeugeotLight.otf");
+}
+@font-face {
+	font-family: "PeugeotBold";
+	src: url("./fonts/peugeot/PeugeotBold.otf");
+}
+
 :root{
 	--dark_blue: #111827;
 	--dark_blue_100:rgba(217, 217, 217, 0.05);
@@ -48,7 +69,7 @@
 }
 body {
 	font-size: 1rem;
-	font-family: "Epunda Slab", sans-serif;
+	font-family: "JosefinSlab", sans-serif;
 }
 p, h3, h2{
 	margin: 0;
@@ -67,22 +88,18 @@ p, h3, h2{
 	letter-spacing: 0px;
 
 }
-.navbar {
-	position: sticky;
-	top: 0;
-	z-index: 1000;
-	background: #fff;
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	padding: 1rem 3.75rem;
-	border-bottom: 2px solid #eaeaea;
+.navbar-nav {
+	gap: var(--spacing_3);
 }
-
-.navbar-left {
-	display: flex;
-	align-items: center;
-	gap: 0.5em;
+.nav-link{
+	font-family: "PeugeotBold";
+	font-size: var(--font-base);
+	color: var(--dark_blue);
+}
+.navbar-nav .dropdown-item{
+	font-family: "PeugeotBold";
+	font-size: var(--font-base);
+	color: var(--dark_blue);
 }
 
 .navbar-logo img {
@@ -90,55 +107,49 @@ p, h3, h2{
 	width: 85px;
 	display: block;
 }
-
-.navbar-right {
-	display: flex;
-	align-items: center;
-	gap: 27px;
-}
-
-.navbar-register-btn,
-.navbar-signin-btn {
-	display: none;
-	background: #111827;
-	color: #EBEBEB;
+.navbar-toggler{
+	background: transparent;
+	outline: none;
 	border: none;
-	padding: 15px 23px;
-	border-radius: 4px;
-	font-size: 1em;
-	line-height: 20px;
-	font-weight: 500;
-	cursor: pointer;
+}
+.navbar-toggler:focus{
+	border: 1px solid var(--primary_red);
+	box-shadow: 0 0 0 var(--red-200);
+}
+.navbar-toggler img{
+	width: 2.5rem;
+}
+.nav_search_input{
+	padding: 8px 4px;
+    border-radius: 0;
+    border: none;
+    background: transparent;
+	outline: none;
+    border-bottom: 1px solid var(--dark_blue);
 }
 
-.navbar-register-btn:hover,
-.navbar-signin-btn:hover {
-	background: #DA251C;
-}
-
-.navbar-hamburger,
-.navbar-search-icon {
-	width: 32px;
-	height: 32px;
-	display: flex;
+.nav_search_button{
+	background: transparent;
+	width: 2rem;
+	height: 2rem;
+	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	cursor: pointer;
+	outline: none;
+	border: none;
 }
-
-.navbar-hamburger svg {
-	width: var(--spacing_2);
-	height: var(--spacing_2);
-	fill: var(--primary_red);
+.nav_right{
+	display: flex;
+	align-items: center;
+	gap: var(--spacing_3)
 }
-
-.navbar-search-icon svg {
-	width: 40px;
-	height: 40px;
-}
-
-.menu-bar {
-	display: none;
+.register_button{
+	background: var(--dark_blue);
+	padding: var(--spacing_1) var(--spacing_2);
+	border: none;
+	border-radius: var(--spacing_small);
+	color: var(--white-100);
+	font-family: "PeugeotBold";
 }
 
 .ticker-bar {
@@ -214,6 +225,7 @@ p, h3, h2{
 	font-weight: var(--weight-medium);
 	border: none;
 	outline: none;
+	font-family: "Peugeot", sans-serif;
 
 }
 .live_tag{
@@ -281,7 +293,28 @@ p, h3, h2{
     border: 1px solid var(--grey_200);
    
 }
+.news_content_container{
+	overflow-y: auto;
+}
 
+.news_content_container::-webkit-scrollbar{
+	display: none;
+}
+.max-h-xl{
+	max-height: 720px;
+}
+.max-h-lg{
+	max-height: 420px;
+}
+.max-h-200{
+	max-height: 200px;
+}
+.max-h-6l{
+	max-height: 620px;
+}
+.max-h-6xl{
+	max-height: 600px;
+}
 /* NEWS CARD */
 .news_card_container{
 	background:white;
@@ -294,12 +327,14 @@ p, h3, h2{
 	font-size: var(--font_10);
 	text-transform: uppercase;
 	margin: 0;
+	font-family: "PeugeotBold", sans-serif;
 }
 .news_card_title{
 	color: var(--dark_blue);	
 	font-weight: var(--weight_bold);
 	font-size: var(--font-base);
 	line-height: 21px;
+	font-family: "JosefinSlabBold", sans-serif;
 }
 .news_card_info_container{
 	gap: var(--spacing_1);
@@ -310,6 +345,7 @@ p, h3, h2{
 .news_card_author{
 	color: var(--primary_red);
 	font-size: var(--font_10);
+	font-family: "PeugeotLight", sans-serif;
 }
 .news_card_timestamp_container {
 	gap: 8px
@@ -449,9 +485,13 @@ p, h3, h2{
 	background: var(--dark_blue);
 	padding: var(--spacing_small) var(--spacing_1);
 	border-radius: 8px;
-	max-height: 720px;
+	max-height: 420px;
 	overflow-y: auto;
 }
+.sport_scores_container::-webkit-scrollbar{
+	display: none;
+}
+
 .sports_dropdown_button{
 	padding: var(--spacing_tiny) var(--spacing_1);
 	background: var(--white-100);
@@ -471,15 +511,17 @@ p, h3, h2{
 }
 .team_name{
 	color: var(--white-100);
-	font-size: var(--font_14);
+	font-size: var(--font-14);
 	font-weight: var(--weight-medium);
 	margin: 0;
+	font-family: "Peugeot", sans-serif;
 }
 .match_scores{
 	color: var(--white-100);
 	font-size: var(--font-14);
 	font-weight: var(--weight-medium);
 	margin: 0;
+	font-family: "Peugeot", sans-serif;
 }
 
 .results{
@@ -494,6 +536,7 @@ p, h3, h2{
 	font-size: var(--font_10);
 	font-weight: var(--weight-medium);
 	margin: 0;
+	font-family: "Peugeot", sans-serif;
 }
 .live_card_container{
 	background: var(--grey-400);
@@ -619,27 +662,58 @@ footer_social_links a{
 	color: var(--blue_100);
 }
 
-#search_form {
+#search_form, #footer_search_form {
 	display: flex;
 	align-items: center;
-	background: #fff;
+	background: transparent;
 	border: 1px solid var(--red-200);
 	border-radius: 12px;
 	width: 100%;
 	padding: 0.8rem 1.3rem;
 	
 }
-#search_form input{
+
+#search_form input, #footer_search_form input{
 	height: var(--spacing_3);
     width: 100%;
     border: none;
     outline: none;
 	font-size: var(--font-md);
+	background: transparent;
 }
 #search_form input::placeholder{
 	color: var(--dark_blue);
 	font-weight: var(--weight-medium);
 	
+}
+
+/* ADS */
+.ads_block{
+	display: flex;
+	justify-self: center;
+	/* temporary styles */
+	background: var(--primary_red);
+	color: var(--white-100);
+	font-weight: var(--weight-medium);
+	font-size: var(--font-base);
+	justify-content: center;
+	padding: var(--spacing_3);
+	margin: 2rem 0;
+	border-radius: 8px;
+	align-items: center;
+}
+.ads_medium_rect{
+	width: 300px;
+	height: 250px;
+}
+.ads_leaderboard_rect{
+	width: 728px;
+	height: 90px;
+} 
+.ads_vertical_rect{
+	width: 100%;
+	height: 600px;
+
 }
 
 .footer_form_btn{
@@ -729,6 +803,10 @@ footer_social_links a{
 	.footer_copyright{
 		padding: var(--spacing_2);
 	}
+	.ads_leaderboard_rect{
+		width: 320px;
+		height: 50px;
+	}
 }
 @media screen and (min-width: 768px) {
 	.breaking_banner{
@@ -762,4 +840,31 @@ footer_social_links a{
 		gap: var(--spacing_2);
 		justify-content: space-between;
 	}
+}
+@media screen and (min-width:1440px) {
+	.breaking_banner{
+		padding: 1rem 4rem;
+	}
+	.navbar{
+		padding: var(--spacing_1) 4rem ;
+	}
+	.main_section_container{
+		padding: 1.2rem 4rem;
+	}
+	
+}
+@media screen and (min-width:1560px) {
+	.breaking_banner{
+		padding: 1rem 22rem;
+	}
+	.navbar{
+		padding: var(--spacing_1) 22rem ;
+	}
+	.main_section_container{
+		padding: 1.2rem 22rem;
+	}
+	.footer{
+		padding: 1.2rem 22rem;
+	}
+	
 }

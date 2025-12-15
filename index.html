@@ -5,10 +5,6 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width,initial-scale=1.0">
 	<title>PM NEWS</title>
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap"
-		rel="stylesheet">
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
 	<link href="">
 	<link href="styles.css" rel="stylesheet" />
@@ -20,45 +16,61 @@
 		<p><b>BREAKING: </b>Summer transfer window: Grading big signings in women's soccer</p>
 	</div>
 	<!-- NAVBAR -->
-	<nav class="navbar">
-		<div class="navbar-left">
-			<a class="navbar-logo" href="#">
-				<img src="images/svg/logo.svg" alt="Site Logo">
-			</a>
-		</div>
-		<div class="navbar-right">
-			<button class="navbar-register-btn">Register</button>
-			<button class="navbar-signin-btn">Sign in</button>
-			<span class="navbar-search-icon" title="Search">
-				<svg viewBox="0 0 24 24">
-					<circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none" />
-					<line x1="17" y1="17" x2="21" y2="21" stroke="currentColor" stroke-width="2" />
-				</svg>
-			</span>
+	<nav class="navbar navbar-expand-lg bg-body-tertiary">
+		<div class="container-fluid">
+			<a class="navbar-brand" href="#"><img src="images/svg/logo.svg" alt="PM News Logo"></a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+				data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+				aria-label="Toggle navigation">
+				<img src="/images/svg/menu.svg" />
+			</button>
+			<div class="collapse navbar-collapse" id="navbarSupportedContent">
+				<ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+					<li class="nav-item">
+						<a class="nav-link active" aria-current="page" href="#">Home</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#">Sports</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#">Business</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#">AI News</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#">Politics</a>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+							aria-expanded="false">
+							More
+						</a>
+						<ul class="dropdown-menu">
+							<li><a class="dropdown-item" href="#">Entertainment</a></li>
+							<li><a class="dropdown-item" href="#">Metro</a></li>
+							<li>
+								<hr class="dropdown-divider">
+							</li>
+							<li><a class="dropdown-item" href="#">Listen</a></li>
+							<li><a class="dropdown-item" href="#">Watch</a></li>
+						</ul>
+					</li>
 
-			<span class="navbar-hamburger" title="Menu">
-				<svg viewBox="0 0 24 24">
-					<rect y="4" width="24" height="2" />
-					<rect y="11" width="24" height="2" />
-					<rect y="18" width="24" height="2" />
-				</svg>
-			</span>
+				</ul>
+				<div class="nav_right">
+					<a href="/">
+						<button class="register_button">Register</button>
+					</a>
+					<form id="search_form">
+						<input placeholder="Search..." id="search" name="search" class="nav_search_input d-none" />
+						<button id="nav_search_btn" type="button" class="nav_search_button"><img
+								src="./images/svg/search.svg" alt="search button" /></button>
+					</form>
+				</div>
+			</div>
 		</div>
 	</nav>
-
-	<div class="menu-bar">
-		<span>Home</span>
-		<span>Sports</span>
-		<span>Business</span>
-		<span>Ainews</span>
-		<span>Politics</span>
-		<span>News</span>
-		<span>Entertainment</span>
-		<span>Metro</span>
-		<span>Listen</span>
-		<span>Watch</span>
-	</div>
-	<!-- End of Nav -->
 	<div class="ticker-bar">
 		<div class="ticker-content">
 			<Span>
@@ -94,11 +106,13 @@
 			</span>
 		</div>
 	</div>
+	<!-- End of Nav -->
+
 
 	<main class="main_section_container">
-
+		<!-- Hero:section -->
 		<div class="row align-items-start mt-3 mt-lg-0">
-			<div class="col-12 col-lg-4 col-xl-4 order-2 order-lg-1">
+			<div class="col-12 col-lg-4 col-xl-4 order-2 order-lg-1 mt-0 mt-lg-5 ">
 				<!-- trending news section -->
 
 				<div class="section_header ">
@@ -112,7 +126,7 @@
 					<span class="line"></span>
 				</div>
 				<!-- TRENDING NEWS CONTENT -->
-				<div>
+				<div class="news_content_container max-h-xl">
 					<!-- news card  -->
 					<div class="news_card_container mt-0 mt-lg-5 ">
 						<p class="news_card_category">Politics</p>
@@ -275,7 +289,7 @@
 					<h2 class="featured__title">Chowdeck Secured $9m funding to drive expansion in Nigeria, Ghana</h2>
 					<p class="featured__details">Lagos-based food delivery startup Chowdeck has raised $9 million in
 						Series A
-						funding to launch a quick commerce strategy and expand operations in Nigeria and Ghana</p>
+						funding to launch a quick commerce strategy and expand operations in Nigeria and Ghana.</p>
 
 					<div class="d-flex justify-content-start align-items-center news_card_info_container">
 						<p class="news_card_author">PM News Editor</p>
@@ -284,83 +298,87 @@
 					</div>
 				</section>
 				<!-- Featured -->
-				<!-- Other NEWS -->
 
-				<!-- NEWS CARD WITH IMAGE  -->
-				<div class="news_card_image_container">
-					<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-					<div>
-						<p class="news_card_category">Politics</p>
-						<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-							ADC
-						</h3>
-						<div class="news_card_footer d-flex justify-content-between  ">
-							<div
-								class="d-flex justify-content-start align-items-center news_card_info_container flex-wrap">
-								<p class="news_card_author">PM News Editor</p>
-								<span class="dot grey_dot"></span>
-								<p class="news_card_timestamp">33 Mins ago</p>
+				<div class="news_content_container max-h-200">
+					<!-- Other NEWS -->
 
+					<!-- NEWS CARD WITH IMAGE  -->
+					<div class="news_card_image_container">
+						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+						<div>
+							<p class="news_card_category">Politics</p>
+							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
+								ADC
+							</h3>
+							<div class="news_card_footer d-flex justify-content-between  ">
+								<div
+									class="d-flex justify-content-start align-items-center news_card_info_container flex-wrap">
+									<p class="news_card_author">PM News Editor</p>
+									<span class="dot grey_dot"></span>
+									<p class="news_card_timestamp">33 Mins ago</p>
+
+								</div>
+								<button class="mic_button">
+									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+								</button>
 							</div>
-							<button class="mic_button">
-								<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-							</button>
+						</div>
+
+					</div>
+					<!-- END_OF NEWS Card with image -->
+
+					<!-- NEWS CARD WITH IMAGE  -->
+					<div class="news_card_image_container">
+						<img src="./images/png/whitehouse.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+						<div>
+							<p class="news_card_category">Politics</p>
+							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
+								ADC
+							</h3>
+							<div class="news_card_footer d-flex justify-content-between">
+								<div class="d-flex justify-content-start align-items-center news_card_info_container">
+									<p class="news_card_author">PM News Editor</p>
+									<span class="dot grey_dot "></span>
+									<p class="news_card_timestamp">33 Mins ago</p>
+
+								</div>
+								<button class="mic_button">
+									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+								</button>
+							</div>
+						</div>
+
+					</div>
+					<!-- END_OF NEWS Card with image -->
+
+					<!-- NEWS CARD WITH IMAGE  -->
+					<div class="news_card_image_container">
+						<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+						<div>
+							<p class="news_card_category">Politics</p>
+							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
+								ADC
+							</h3>
+							<div class="news_card_footer d-flex justify-content-between">
+								<div class="d-flex justify-content-start align-items-center news_card_info_container">
+									<p class="news_card_author">PM News Editor</p>
+									<span class="dot grey_dot"></span>
+									<p class="news_card_timestamp">33 Mins ago</p>
+
+								</div>
+								<button class="mic_button">
+									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+								</button>
+							</div>
 						</div>
 					</div>
-
+					<!-- END_OF NEWS Card with image -->
 				</div>
-				<!-- END_OF NEWS Card with image -->
 
-				<!-- NEWS CARD WITH IMAGE  -->
-				<div class="news_card_image_container">
-					<img src="./images/png/whitehouse.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-					<div>
-						<p class="news_card_category">Politics</p>
-						<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-							ADC
-						</h3>
-						<div class="news_card_footer d-flex justify-content-between">
-							<div class="d-flex justify-content-start align-items-center news_card_info_container">
-								<p class="news_card_author">PM News Editor</p>
-								<span class="dot grey_dot "></span>
-								<p class="news_card_timestamp">33 Mins ago</p>
-
-							</div>
-							<button class="mic_button">
-								<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-							</button>
-						</div>
-					</div>
-
-				</div>
-				<!-- END_OF NEWS Card with image -->
-
-				<!-- NEWS CARD WITH IMAGE  -->
-				<div class="news_card_image_container">
-					<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-					<div>
-						<p class="news_card_category">Politics</p>
-						<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-							ADC
-						</h3>
-						<div class="news_card_footer d-flex justify-content-between">
-							<div class="d-flex justify-content-start align-items-center news_card_info_container">
-								<p class="news_card_author">PM News Editor</p>
-								<span class="dot grey_dot"></span>
-								<p class="news_card_timestamp">33 Mins ago</p>
-
-							</div>
-							<button class="mic_button">
-								<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-							</button>
-						</div>
-					</div>
-				</div>
-				<!-- END_OF NEWS Card with image -->
 
 				</section>
 			</div>
-			<div class="col-12 col-lg-3 order-3">
+			<div class="col-12 col-lg-3 order-3  mt-0 mt-lg-5 ">
 				<section>
 					<div class="section_header ">
 						<div class="d-flex align-items-center gap__5">
@@ -372,83 +390,89 @@
 						<span class="line"></span>
 					</div>
 
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
-					</div>
-					<div class="feed_card">
-						<span class="dot red_dot"></span>
-						<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+					<div class="news_content_container max-h-xl">
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+						<div class="feed_card">
+							<span class="dot red_dot"></span>
+							<p>EFCC’s sudden probe of Tambuwal, others politically motivated - ADC</p>
+						</div>
+
 					</div>
 
 				</section>
 			</div>
 		</div>
-
+		<div class="ads_block ads_leaderboard_rect">
+			<h3>Ads Placeholder</h3>
+		</div>
+		<!-- Hero:section:- `end__of -->
 
 		<!-- Entertainment -->
 
@@ -486,80 +510,90 @@
 					</div>
 				</div>
 				<div class="col-12 col-lg-5">
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container mt-3 mt-lg-0">
-						<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">entertainment</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+					<div class="max-h-lg news_content_container">
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class=" news_card_image_container mt-3 mt-lg-0">
+							<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">entertainment</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
+						<!-- END_OF NEWS Card with image -->
 
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">Politics</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">Politics</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
+						<!-- END_OF NEWS Card with image -->
 
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">business</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">business</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
 						</div>
+						<!-- END_OF NEWS Card with image -->
 					</div>
-					<!-- END_OF NEWS Card with image -->
 				</div>
 
 			</div>
 		</section>
 		<!-- END-OF ENTERTAINMENT SECTION -->
-
+		<div class="ads_block ads_leaderboard_rect">
+			<h3>Ads Placeholder</h3>
+		</div>
 		<!-- SPORTS SECTION -->
 		<section class="mt-5">
 			<div class="section_header main">
@@ -596,167 +630,174 @@
 							</button>
 						</div>
 					</div>
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container mb-4">
-						<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">business</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+					<div class="news_content_container max-h-200">
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container mb-4">
+							<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">business</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container mb-4">
-						<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">business</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container mb-4">
+							<img src="./images/png/tacha.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">business</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
 						</div>
+						<!-- END_OF NEWS Card with image -->
 					</div>
-					<!-- END_OF NEWS Card with image -->
+
 				</div>
 
 				<div class="col-12 col-lg-3">
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+					<div class="news_content_container max-h-xl">
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF: NEWS CARD PLAIN -->
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF: NEWS CARD PLAIN -->
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF: NEWS CARD PLAIN -->
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF: NEWS CARD PLAIN -->
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF: NEWS CARD PLAIN -->
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF: NEWS CARD PLAIN -->
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-					<!-- NEWS CARD PLAIN -->
-					<div class="news_card_container border-0 mb-4">
-						<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
-						</h3>
-						<div class="d-flex justify-content-start align-items-center news_card_info_container">
-							<p class="news_card_author">PM News Editor</p>
-							<span class="dot white_dot"></span>
-							<div class="d-flex news_card_timestamp_container">
-								<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF: NEWS CARD PLAIN -->
+						<!-- NEWS CARD PLAIN -->
+						<div class="news_card_container border-0 mb-4">
+							<h3 class="news_card_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+							</h3>
+							<div class="d-flex justify-content-start align-items-center news_card_info_container">
+								<p class="news_card_author">PM News Editor</p>
+								<span class="dot white_dot"></span>
+								<div class="d-flex news_card_timestamp_container">
+									<p class="news_card_timestamp">33 Mins ago</p>
 
+								</div>
 							</div>
 						</div>
+						<!-- END_OF: NEWS CARD PLAIN -->
 					</div>
-					<!-- END_OF: NEWS CARD PLAIN -->
-
-
 				</div>
 
 				<div class="col-12 col-lg-4">
@@ -1048,10 +1089,14 @@
 						<!-- results card :end-->
 
 					</section>
+					<div class=" ads_block ads_vertical_rect "> Ads Placeholder</div>
 				</div>
 			</div>
 		</section>
 		<!-- SPORTS SECTION:END -->
+		<div class="ads_block ads_leaderboard_rect">
+			<h3>Ads Placeholder</h3>
+		</div>
 
 		<!-- AI -->
 
@@ -1071,7 +1116,8 @@
 						<div class="et_backdrop_overlay  d-flex flex-column justify-content-between">
 							<span class=" et_tag">AI</span>
 							<div>
-								<h2 class="et_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign</h2>
+								<h2 class="et_title">CHAN 2024: Sudan humiliate Nigeria 4–0 to end Eagles' campaign
+								</h2>
 								<div class="news_card_footer d-flex justify-content-between">
 									<div
 										class="d-flex justify-content-start align-items-center news_card_info_container">
@@ -1087,156 +1133,222 @@
 							</div>
 						</div>
 					</div>
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">AI</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+					<div class="news_content_container max-h-200">
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
+
 						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
+								</div>
+							</div>
+
+						</div>
+						<!-- END_OF NEWS Card with image -->
 
 					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">AI</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-
-								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
-							</div>
-						</div>
-
-					</div>
-					<!-- END_OF NEWS Card with image -->
-
 
 				</div>
 
 				<div class="col-12 col-lg-6 col-xl-4">
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">AI</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+					<div class="news_content_container max-h-6l">
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
+
 						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">AI</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
+
 						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">AI</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
+
 						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">AI</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
-						</div>
 
+						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
+								</div>
+							</div>
+
+						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">AI</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
+								</div>
+							</div>
+
+						</div>
+						<!-- END_OF NEWS Card with image -->
+						<div class="d-flex justify-content-end">
+							<button class="more_button">More</button>
+						</div>
 					</div>
-					<!-- END_OF NEWS Card with image -->
-					<div class="d-flex justify-content-end">
-						<button class="more_button">More</button>
-					</div>
+
 				</div>
 
 				<div class="col-12 col-lg-6 col-xl-3">
-					<br />
 					<div class="section_header">
 						<div class="d-flex align-items-center gap__5">
 							<h2>
@@ -1246,121 +1358,138 @@
 						</div>
 						<span class="line"></span>
 					</div>
+					<div class="news_content_container max-h-6xl">
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/svg/speaker-icon.svg" />
+							<div>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot white_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/svg/speaker-icon.svg" />
-						<div>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot white_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+									</div>
 
-								</div>
-
-							</div>
-						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/svg/speaker-icon.svg" />
-						<div>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot white_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
 								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/svg/speaker-icon.svg" />
-						<div>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot white_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/svg/speaker-icon.svg" />
+							<div>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot white_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+									</div>
 								</div>
-
 							</div>
 						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/svg/speaker-icon.svg" />
-						<div>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot white_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-								</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/svg/speaker-icon.svg" />
+							<div>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot white_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+									</div>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/svg/speaker-icon.svg" />
-						<div>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot white_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-								</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/svg/speaker-icon.svg" />
+							<div>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot white_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+									</div>
 
+								</div>
 							</div>
 						</div>
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/svg/speaker-icon.svg" />
-						<div>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot white_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-								</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/svg/speaker-icon.svg" />
+							<div>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot white_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+									</div>
 
+								</div>
 							</div>
 						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/svg/speaker-icon.svg" />
+							<div>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot white_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
+									</div>
+
+								</div>
+							</div>
+						</div>
+						<!-- END_OF NEWS Card with image -->
+
 					</div>
-					<!-- END_OF NEWS Card with image -->
 
 				</div>
 			</div>
 		</section>
 
 		<!-- AI: END -->
+		<div class="ads_block ads_leaderboard_rect">
+			<h3>Ads Placeholder</h3>
+		</div>
 
 		<!-- Watch Start -->
 		<!-- WATCH:END -->
@@ -1402,84 +1531,95 @@
 				</div>
 
 				<div class="col-12 col-lg-5">
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container mt-3 mt-lg-0">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">Metro</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
+					<div class="news_content_container max-h-lg">
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container mt-3 mt-lg-0">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">Metro</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
+
 						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">Metro</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">Metro</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-
+									</div>
+									<button class="mic_button">
+										<img src="./image/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./image/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
+
 						</div>
+						<!-- END_OF NEWS Card with image -->
+						<!-- NEWS CARD WITH IMAGE  -->
+						<div class="news_card_image_container">
+							<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
+							<div>
+								<p class="news_card_category">Metro</p>
+								<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically
+									motivated -
+									ADC
+								</h3>
+								<div class="news_card_footer d-flex justify-content-between">
+									<div
+										class="d-flex justify-content-start align-items-center news_card_info_container">
+										<p class="news_card_author">PM News Editor</p>
+										<span class="dot grey_dot"></span>
+										<p class="news_card_timestamp">33 Mins ago</p>
 
-					</div>
-					<!-- END_OF NEWS Card with image -->
-					<!-- NEWS CARD WITH IMAGE  -->
-					<div class="news_card_image_container">
-						<img src="./images/png/bolaji.jpg" class="news_card_thumbnail" alt="news thumbnail" />
-						<div>
-							<p class="news_card_category">Metro</p>
-							<h3 class="news_card_title">EFCC’s sudden probe of Tambuwal, others politically motivated -
-								ADC
-							</h3>
-							<div class="news_card_footer d-flex justify-content-between">
-								<div class="d-flex justify-content-start align-items-center news_card_info_container">
-									<p class="news_card_author">PM News Editor</p>
-									<span class="dot grey_dot"></span>
-									<p class="news_card_timestamp">33 Mins ago</p>
-
+									</div>
+									<button class="mic_button">
+										<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
+									</button>
 								</div>
-								<button class="mic_button">
-									<img src="./images/svg/mic.svg" class="news_card_mic_icon" />
-								</button>
 							</div>
+
 						</div>
+						<!-- END_OF NEWS Card with image -->
 
+						<div class="d-flex justify-content-end">
+							<button class="more_button">More</button>
+						</div>
 					</div>
-					<!-- END_OF NEWS Card with image -->
 
-					<div class="d-flex justify-content-end">
-						<button class="more_button">More</button>
-					</div>
 				</div>
 			</div>
 		</section>
 		<!-- Metro:End -->
-
+		<div class="ads_block ads_leaderboard_rect">
+			<h3>Ads Placeholder</h3>
+		</div>
 		<!-- SPONSORED -->
 		<section class="mt-5">
 			<div class="section_header main">
@@ -1688,7 +1828,7 @@
 				</div>
 			</div>
 			<div class="col-12 col-lg-2 d-flex justify-content-end">
-				<button class="footer_button">Sign up</button>
+				<a href="/"><button class="footer_button">Sign up</button></a>
 			</div>
 		</div>
 
@@ -1725,8 +1865,8 @@
 				</div>
 			</div>
 			<div class="col-12 col-lg-3 order-1 order-lg-2">
-				<form id="search_form" action="#" method="GET">
-					<input type="search" name="search" placeholder="Search...">
+				<form id="footer_search_form" class="search_form">
+					<input type="search" id="footer_search_input" name="search" placeholder="Search...">
 					<button type="submit" class="footer_form_btn">
 						<img src="./images/svg/search.svg" />
 					</button>
@@ -1742,6 +1882,8 @@
 
 	</footer>
 
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="/main.js"></script>
 
 </body>
 
